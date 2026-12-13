@@ -1,7 +1,7 @@
 from machine import Pin, ADC 
 import utime, time
 
-mic = ADC(28)# initialisation de l'entrée analogique
+mic = ADC(26)# initialisation de l'entrée analogique
 # le préamplificateur positionne la tension moyenne à 1.65V pour avoir une sinusoide du signal complète avec la partie négative du signal.
 # donc on a une plage de tension de 1.65 à 3.3V
 # table de conversion des seuils (volts) en valeur numériques: mic*65536(16bits)/3,3(tension d'alim du micro-electret)

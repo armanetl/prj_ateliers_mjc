@@ -18,7 +18,7 @@ bouton_gauche = Pin(15, Pin.IN, Pin.PULL_UP)
 bouton_droite = Pin(16, Pin.IN, Pin.PULL_UP)
 
 # Micro electret branche sur l'entree analogique 28.
-micro = ADC(28)
+micro = ADC(26)
 SEUIL_CLAP = 52463
 VITESSE = 1500  # Temps pour reproduire une action, en millisecondes.
 DUREE_JEU = 20  # Duree de la partie, en secondes.
