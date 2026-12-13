@@ -17,8 +17,9 @@ from wavplayer import WavPlayer
 '''
 
 lecteur = WavPlayer(id=0, sck_pin=Pin(8), ws_pin=Pin(9), sd_pin=Pin(7), ibuf=40000, root="/")
-#fichier = "music-16k-16bits-mono.wav"
-fichier = "moodmode-retro-game-arcade-236133_pico_small.wav"
+lecteur.set_volume(5)
+fichier = "music-16k-16bits-mono.wav"
+#fichier = "moodmode-retro-game-arcade-236133_pico_small.wav"
 
 # Lecture normale du fichier WAV pendant 2 secondes.
 lecteur.play(fichier)
